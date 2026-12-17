@@ -96,6 +96,26 @@
             </p>
         </div>
 
+        <!-- DOWNLOAD APLIKASI RIMBA CODE -->
+        <div class="download-app-section">
+            <h3>Siap Menjelajahi Rimba Code?</h3>
+
+            <p>
+                Unduh aplikasi Rimba Code dan mulai pengalaman
+                belajar rantai makanan berbasis Augmented Reality!
+            </p>
+
+            <a href="https://zjahraa.itch.io/rimba-code"
+            class="btn-download-app"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                <span>⬇</span>
+                Download Aplikasi Rimba Code
+            </a>
+
+            <small>Download aplikasi melalui itch.io</small>
+        </div>
     </div>
 </section>
 

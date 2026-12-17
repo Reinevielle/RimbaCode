@@ -137,6 +137,62 @@
             background: #ebcb28;
         }
 
+        /* TOMBOL DOWNLOAD ITCH.IO */
+        .download-app-section a.button-itchio {
+            display: inline-block;
+            background-color: #356b43;
+            color: #ffffff !important;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+            margin-top: 5px;
+        }
+
+        .download-app-section a.button-itchio:hover {
+            background-color: #244c30;
+            color: #fff5ce !important;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 12px #00000020;
+        }
+        
+        /* DOWNLOAD APLIKASI */
+        .download-app-section {
+            background: var(--cream);
+            padding: 40px 25px;
+            margin: 40px auto;
+            border-radius: 18px;
+            text-align: center;
+            max-width: 850px;
+        }
+
+        .download-app-section h2 {
+            color: var(--deep-forest);
+            margin-bottom: 12px;
+        }
+
+        .download-app-section p {
+            color: var(--text);
+            margin-bottom: 22px;
+        }
+
+        .button-itchio {
+            background: var(--forest);
+            color: var(--white);
+        }
+
+        .button-itchio:hover {
+            background: var(--deep-forest);
+            transform: translateY(-2px);
+        }
+
+        .download-app-section small {
+            display: block;
+            margin-top: 14px;
+            color: var(--brown);
+        }
+
         /* HERO */
 
         .hero {
